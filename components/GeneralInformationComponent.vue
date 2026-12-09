@@ -138,7 +138,7 @@ const educationItems = [
             '<a href="files/GatewayB1Students.pdf" target="_blank">Gateway 2nd Student Book</a>',
             '<a href="files/GatewayB2Studentsbook2nd.pdf" target="_blank">Gateway 2nd B2</a>',
             '<a href="files/Gateway2edB1plusWorkbook.pdf" target="_blank">Gateway workbook</a>',
-            '<a href="files/op.docx" target="_blank">Образовательная программа</a>',
+            '<a href="files/op.pdf" target="_blank">Образовательная программа</a>',
         ]
     },
     {
